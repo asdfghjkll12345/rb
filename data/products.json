@@ -1,1 +1,2592 @@
-{}
+{
+ "Aventon:8102973866179": {
+  "site": "Aventon",
+  "name": "Level 3 Ebike",
+  "url": "https://www.aventon.com/en-ca/products/level-3-commuter-ebike",
+  "price": 2699.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8120996626627": {
+  "site": "Aventon",
+  "name": "Pace 4 Step-Through Ebike",
+  "url": "https://www.aventon.com/en-ca/products/pace-4-step-through-ebike",
+  "price": 2499.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8103006863555": {
+  "site": "Aventon",
+  "name": "Level 3 Step-Through Ebike",
+  "url": "https://www.aventon.com/en-ca/products/level-3-step-through-commuter-ebike",
+  "price": 2699.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8247691903171": {
+  "site": "Aventon",
+  "name": "Pace 5 REC Step-Through Ebike",
+  "url": "https://www.aventon.com/en-ca/products/pace-5-rec-step-through-ebike",
+  "price": 2349.0,
+  "compare_at": 2499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:7525724258499": {
+  "site": "Aventon",
+  "name": "Pace 500.3 Step-Through Ebike",
+  "url": "https://www.aventon.com/en-ca/products/pace500-3-step-through-ebike",
+  "price": 2499.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8235337515203": {
+  "site": "Aventon",
+  "name": "Level 4 REC Step-Through Ebike",
+  "url": "https://www.aventon.com/en-ca/products/level-4-rec-step-through-ebike",
+  "price": 2499.0,
+  "compare_at": 2799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8235337482435": {
+  "site": "Aventon",
+  "name": "Level 4 REC Ebike",
+  "url": "https://www.aventon.com/en-ca/products/level-4-rec-ebike",
+  "price": 2499.0,
+  "compare_at": 2799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8235337580739": {
+  "site": "Aventon",
+  "name": "Level 4 ADV Step-Through Ebike",
+  "url": "https://www.aventon.com/en-ca/products/level-4-adv-step-through-ebike",
+  "price": 3749.0,
+  "compare_at": 3899.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8235337547971": {
+  "site": "Aventon",
+  "name": "Level 4 ADV Ebike",
+  "url": "https://www.aventon.com/en-ca/products/level-4-adv-ebike",
+  "price": 3749.0,
+  "compare_at": 3899.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8230101483715": {
+  "site": "Aventon",
+  "name": "Current EXP Ebike",
+  "url": "https://www.aventon.com/en-ca/products/current-exp-ebike",
+  "price": 8399.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8230101254339": {
+  "site": "Aventon",
+  "name": "Current ADV Ebike",
+  "url": "https://www.aventon.com/en-ca/products/current-adv-ebike",
+  "price": 5499.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8232698380483": {
+  "site": "Aventon",
+  "name": "Ramblas ADV Ebike",
+  "url": "https://www.aventon.com/en-ca/products/ramblas-adv-ebike",
+  "price": 3799.0,
+  "compare_at": 4099.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8189037904067": {
+  "site": "Aventon",
+  "name": "Soltera 3 ADV Ebike",
+  "url": "https://www.aventon.com/en-ca/products/soltera-3-ebike",
+  "price": 2099.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8153095700675": {
+  "site": "Aventon",
+  "name": "Aventure M Ebike",
+  "url": "https://www.aventon.com/en-ca/products/aventure-m-ebike",
+  "price": 3799.0,
+  "compare_at": 4099.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8135325286595": {
+  "site": "Aventon",
+  "name": "Aventure 3 Step-Through Ebike",
+  "url": "https://www.aventon.com/en-ca/products/aventure-3-step-through-ebike",
+  "price": 2499.0,
+  "compare_at": 2799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8135325221059": {
+  "site": "Aventon",
+  "name": "Aventure 3 Ebike",
+  "url": "https://www.aventon.com/en-ca/products/aventure-3-ebike",
+  "price": 2499.0,
+  "compare_at": 2799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8104891023555": {
+  "site": "Aventon",
+  "name": "Abound LR Ebike",
+  "url": "https://www.aventon.com/en-ca/products/abound-lr-ebike",
+  "price": 2649.0,
+  "compare_at": 2799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8076635013315": {
+  "site": "Aventon",
+  "name": "Sinch 2.5 Ebike",
+  "url": "https://www.aventon.com/en-ca/products/sinch-2-5-ebike",
+  "price": 2799.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8076614467779": {
+  "site": "Aventon",
+  "name": "Soltera 2.5 Ebike",
+  "url": "https://www.aventon.com/en-ca/products/soltera-2-5-ebike",
+  "price": 1699.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:8031065637059": {
+  "site": "Aventon",
+  "name": "Abound SR Ebike",
+  "url": "https://www.aventon.com/en-ca/products/abound-sr-ebike",
+  "price": 2549.0,
+  "compare_at": 2699.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:7714292072643": {
+  "site": "Aventon",
+  "name": "Aventon Mid-Drive Motor",
+  "url": "https://www.aventon.com/en-ca/products/aventon-mid-drive-motor",
+  "price": 1073.03,
+  "compare_at": 1110.63,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:7721573089475": {
+  "site": "Aventon",
+  "name": "Ramblas Ebike",
+  "url": "https://www.aventon.com/en-ca/products/ramblas-electric-mountain-bike",
+  "price": 3599.0,
+  "compare_at": 4099.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:7494192136387": {
+  "site": "Aventon",
+  "name": "Aventure 2 Ebike",
+  "url": "https://www.aventon.com/en-ca/products/aventure2-ebike",
+  "price": 2799.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:7494186500291": {
+  "site": "Aventon",
+  "name": "Aventure 2 Step-Through Ebike",
+  "url": "https://www.aventon.com/en-ca/products/aventure2-step-through-ebike",
+  "price": 2799.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:7367057113283": {
+  "site": "Aventon",
+  "name": "Level 2 Step-Through Ebike",
+  "url": "https://www.aventon.com/en-ca/products/aventon-level-step-through-commuter-ebike",
+  "price": 2699.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Aventon:7369531785411": {
+  "site": "Aventon",
+  "name": "Level 2 Ebike",
+  "url": "https://www.aventon.com/en-ca/products/aventon-level-commuter-ebike",
+  "price": 2699.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Rad Power Bikes:7427876290647": {
+  "site": "Rad Power Bikes",
+  "name": "RadKick\u2122 7-Speed Electric Lightweight Bike",
+  "url": "https://radpowerbikes.ca/products/radkick-7-speed-electric-lightweight-bike",
+  "price": 1899.0,
+  "compare_at": 1899.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Rad Power Bikes:7431812546647": {
+  "site": "Rad Power Bikes",
+  "name": "RadRunner\u2122 Max Electric Cargo Utility Bike",
+  "url": "https://radpowerbikes.ca/products/radrunner-max-electric-cargo-utility-bike",
+  "price": 2899.0,
+  "compare_at": 2999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Rad Power Bikes:7393747042391": {
+  "site": "Rad Power Bikes",
+  "name": "RadRunner\u2122 Plus Electric Cargo Utility Bike",
+  "url": "https://radpowerbikes.ca/products/radrunner-plus-electric-cargo-utility-bike",
+  "price": 2499.0,
+  "compare_at": 2499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Rad Power Bikes:7393747370071": {
+  "site": "Rad Power Bikes",
+  "name": "RadRunner\u2122 Electric Cargo Utility Bike",
+  "url": "https://radpowerbikes.ca/products/radrunner-electric-cargo-utility-bike",
+  "price": 1999.0,
+  "compare_at": 1999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Rad Power Bikes:6975379013719": {
+  "site": "Rad Power Bikes",
+  "name": "RadExpand\u2122 5 Plus Electric Folding Bike",
+  "url": "https://radpowerbikes.ca/products/radexpand-plus-electric-folding-bike",
+  "price": 2299.0,
+  "compare_at": 2299.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Rad Power Bikes:6975379112023": {
+  "site": "Rad Power Bikes",
+  "name": "RadWagon\u2122 5 Electric Cargo Bike",
+  "url": "https://radpowerbikes.ca/products/radwagon-electric-cargo-bike",
+  "price": 2949.0,
+  "compare_at": 2949.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Rad Power Bikes:6975378718807": {
+  "site": "Rad Power Bikes",
+  "name": "Radster\u2122 Trail Electric Off-Road Bike",
+  "url": "https://radpowerbikes.ca/products/radster-trail-electric-off-road-bike",
+  "price": 2699.0,
+  "compare_at": 2699.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Rad Power Bikes:6975378522199": {
+  "site": "Rad Power Bikes",
+  "name": "Radster\u2122 Road Electric Commuter Bike",
+  "url": "https://radpowerbikes.ca/products/radster-road-electric-commuter-bike",
+  "price": 2699.0,
+  "compare_at": 2699.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10466124824773": {
+  "site": "Biktrix",
+  "name": "Stunner CVT Lite",
+  "url": "https://www.biktrix.ca/products/stunner-cvt-lite",
+  "price": 3099.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10482006720709": {
+  "site": "Biktrix",
+  "name": "Midnight Grey 17\" Swift X 2",
+  "url": "https://www.biktrix.ca/products/oob008-sfxmgy1-swift-x-2-midnight-grey-17",
+  "price": 2199.0,
+  "compare_at": 2799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10481974837445": {
+  "site": "Biktrix",
+  "name": "Red 18\" Juggernaut Lite SwapTop",
+  "url": "https://www.biktrix.ca/products/oob007-jlrt26l18rd1-juggernaut-lite-swaptop-18-red",
+  "price": 1549.0,
+  "compare_at": 3399.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10481821876421": {
+  "site": "Biktrix",
+  "name": "Matte Black 26x4 Juggernaut Ultra FS Pro 3",
+  "url": "https://www.biktrix.ca/products/oob006-julfspl264bk2-juggernaut-ultra-fs-pro-3-matte-black-19-26x4",
+  "price": 3999.0,
+  "compare_at": 5999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10474945806533": {
+  "site": "Biktrix",
+  "name": "Black 18\" Juggernaut Lite SwapTop",
+  "url": "https://www.biktrix.ca/products/oob005-jlrt26l18bk1-juggernaut-lite-swaptop-18-black",
+  "price": 1699.0,
+  "compare_at": 3399.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10474938532037": {
+  "site": "Biktrix",
+  "name": "Black Stunner Lite",
+  "url": "https://www.biktrix.ca/products/oob004-stlist26bk1-stunner-lite-black",
+  "price": 1599.0,
+  "compare_at": 2599.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10474844356805": {
+  "site": "Biktrix",
+  "name": "Red 15\" Juggernaut Lite SwapTop",
+  "url": "https://www.biktrix.ca/products/oob001-jlrt244s15rd1-juggernaut-lite-swaptop-15-red",
+  "price": 1699.0,
+  "compare_at": 3399.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10474881384645": {
+  "site": "Biktrix",
+  "name": "White Stunner Lite",
+  "url": "https://www.biktrix.ca/products/oob003-stlist26wh1-stunner-lite-white",
+  "price": 1599.0,
+  "compare_at": 2599.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10469162844357": {
+  "site": "Biktrix",
+  "name": "Yellow-Green Roguehawk FS Step-Over 1",
+  "url": "https://www.biktrix.ca/products/yellow-green-roguehawk-fs-step-over-1",
+  "price": 3299.0,
+  "compare_at": 3699.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8988471787717": {
+  "site": "Biktrix",
+  "name": "Swift CVT 2 - Belt Drive",
+  "url": "https://www.biktrix.ca/products/swift-cvt-2-belt-drive",
+  "price": 3699.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10392481497285": {
+  "site": "Biktrix",
+  "name": "Skycap 3 - Pre-Release",
+  "url": "https://www.biktrix.ca/products/skycap-3-pre-release",
+  "price": 4599.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10344193851589": {
+  "site": "Biktrix",
+  "name": "Cravot eBike Repair Stand",
+  "url": "https://www.biktrix.ca/products/cravot-ebike-repair-stand",
+  "price": 959.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:10330960036037": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra FS Pro AUTO",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-fs-pro-auto",
+  "price": 5499.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8870333808837": {
+  "site": "Biktrix",
+  "name": "Stunner LT Lite",
+  "url": "https://www.biktrix.ca/products/stunner-lt-lite",
+  "price": 3099.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8870333677765": {
+  "site": "Biktrix",
+  "name": "Juggernaut Classic Lite",
+  "url": "https://www.biktrix.ca/products/juggernaut-classic-lite",
+  "price": 3099.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8348510552261": {
+  "site": "Biktrix",
+  "name": "Juggernaut Hub Duo Step-Thru Small 2",
+  "url": "https://www.biktrix.ca/products/juggernaut-hub-duo-step-thru-small-2",
+  "price": 2499.0,
+  "compare_at": 3099.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8811296981189": {
+  "site": "Biktrix",
+  "name": "Biktrix SkyTrike",
+  "url": "https://www.biktrix.ca/products/biktrix-skytrike",
+  "price": 2199.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8516888887493": {
+  "site": "Biktrix",
+  "name": "Juggernaut Lite Plus 2",
+  "url": "https://www.biktrix.ca/products/juggernaut-lite-plus-2",
+  "price": 3599.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8353919107269": {
+  "site": "Biktrix",
+  "name": "Stunner Lite Cruise Step-Over",
+  "url": "https://www.biktrix.ca/products/stunner-lite-cruise-so",
+  "price": 2999.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8353919959237": {
+  "site": "Biktrix",
+  "name": "Stunner Lite Cruise Step-Thru",
+  "url": "https://www.biktrix.ca/products/stunner-lite-cruise-st",
+  "price": 2499.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8326467649733": {
+  "site": "Biktrix",
+  "name": "Swift X 2",
+  "url": "https://www.biktrix.ca/products/swift-x-2",
+  "price": 2499.0,
+  "compare_at": 2799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8459686904005": {
+  "site": "Biktrix",
+  "name": "Swift X 1",
+  "url": "https://www.biktrix.ca/products/swift-x-1",
+  "price": 2199.0,
+  "compare_at": 2499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8409861259461": {
+  "site": "Biktrix",
+  "name": "Kutty X 3",
+  "url": "https://www.biktrix.ca/products/kutty-x3",
+  "price": 2499.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8388188471493": {
+  "site": "Biktrix",
+  "name": "Stunner Step-Over Auto",
+  "url": "https://www.biktrix.ca/products/stunner-step-over-auto",
+  "price": 2999.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8388188504261": {
+  "site": "Biktrix",
+  "name": "Stunner Step-Thru Auto",
+  "url": "https://www.biktrix.ca/products/stunner-step-thru-auto",
+  "price": 2999.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8415071797445": {
+  "site": "Biktrix",
+  "name": "Swift CVT Lite",
+  "url": "https://www.biktrix.ca/products/swift-cvt-lite",
+  "price": 3099.0,
+  "compare_at": 2499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8339569017029": {
+  "site": "Biktrix",
+  "name": "Stunner GO",
+  "url": "https://www.biktrix.ca/products/stunner-go",
+  "price": 1999.0,
+  "compare_at": 1999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8348510716101": {
+  "site": "Biktrix",
+  "name": "Juggernaut Hub Duo Step-Over 2 | Find My Built-in",
+  "url": "https://www.biktrix.ca/products/juggernaut-hub-duo-step-over-2",
+  "price": 2799.0,
+  "compare_at": 3499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8348510617797": {
+  "site": "Biktrix",
+  "name": "Juggernaut Hub Duo Step-Thru 2 | Find My Built-in",
+  "url": "https://www.biktrix.ca/products/juggernaut-hub-duo-step-thru-2",
+  "price": 2799.0,
+  "compare_at": 3499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8380735652037": {
+  "site": "Biktrix",
+  "name": "Rockshox Bluto Fatbike Suspension Fork",
+  "url": "https://www.biktrix.ca/products/rockshox-bluto-fork",
+  "price": 849.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7895626514629": {
+  "site": "Biktrix",
+  "name": "Juggernaut Lite",
+  "url": "https://www.biktrix.ca/products/juggernaut-lite-step-thru",
+  "price": 2299.0,
+  "compare_at": 3199.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8382458691781": {
+  "site": "Biktrix",
+  "name": "Kutty Lite",
+  "url": "https://www.biktrix.ca/products/kutty-lite",
+  "price": 2499.0,
+  "compare_at": 2499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8398345732293": {
+  "site": "Biktrix",
+  "name": "Juggernaut Lite Plus - Limited Edition",
+  "url": "https://www.biktrix.ca/products/juggernaut-lite-plus-le",
+  "price": 3599.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8322903933125": {
+  "site": "Biktrix",
+  "name": "RogueHawk FS Step-Over 2 | 70V",
+  "url": "https://www.biktrix.ca/products/roguehawk-fs-step-over-2",
+  "price": 3699.0,
+  "compare_at": 4699.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8322904096965": {
+  "site": "Biktrix",
+  "name": "RogueHawk FS Step-Thru 2 | 70V",
+  "url": "https://www.biktrix.ca/products/roguehawk-fs-step-thru-2",
+  "price": 3699.0,
+  "compare_at": 4049.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8334900887749": {
+  "site": "Biktrix",
+  "name": "Stunner Lite 3 Step-Thru",
+  "url": "https://www.biktrix.ca/products/stunner-lite-3",
+  "price": 2199.0,
+  "compare_at": 2999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8302819475653": {
+  "site": "Biktrix",
+  "name": "Range Extender Batteries for Roguehawk Series",
+  "url": "https://www.biktrix.ca/products/roguehawk-range-extender",
+  "price": 949.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8155925151941": {
+  "site": "Biktrix",
+  "name": "Wheelset 27.5x3 RND 58mm 150TA/197TA",
+  "url": "https://www.biktrix.ca/products/wheelset-27-5x3-150-ta-197-ta-round-cutouts",
+  "price": 715.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8155922596037": {
+  "site": "Biktrix",
+  "name": "BTX Moto - Front Fork",
+  "url": "https://www.biktrix.ca/products/btx-moto-front-fork",
+  "price": 1299.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8155922333893": {
+  "site": "Biktrix",
+  "name": "CZJB 48V 750W 175mm Freewheel Motor in 26\" SLD 80mm Wheel",
+  "url": "https://www.biktrix.ca/products/wheel-26-rear-juggernaut-lite-st",
+  "price": 600.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8110777761989": {
+  "site": "Biktrix",
+  "name": "XDM Motor ASM v1",
+  "url": "https://www.biktrix.ca/products/xdm-motor-asm-v1",
+  "price": 900.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7976864776389": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra FS Pro 3 - Radiant",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-fs-pro-3-radiant",
+  "price": 9699.0,
+  "compare_at": 9699.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7976859992261": {
+  "site": "Biktrix",
+  "name": "XD Eagle Tempest",
+  "url": "https://www.biktrix.ca/products/xd-eagle-tempest",
+  "price": 8799.0,
+  "compare_at": 8799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7971778789573": {
+  "site": "Biktrix",
+  "name": "Ultra Duo 4 Horizon",
+  "url": "https://www.biktrix.ca/products/ultra-duo-4-horizon-1",
+  "price": 4299.0,
+  "compare_at": 4799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7959809753285": {
+  "site": "Biktrix",
+  "name": "XD Eagle Neptune",
+  "url": "https://www.biktrix.ca/products/xd-eagle-neptune",
+  "price": 9399.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7932109193413": {
+  "site": "Biktrix",
+  "name": "Sample 27 - Swift Cabriolet Mid Drive 18\" 29x2.3",
+  "url": "https://www.biktrix.ca/products/sample-27-swift-cabriolet-mid-drive-18-29x2-3",
+  "price": 3641.5,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7907741401285": {
+  "site": "Biktrix",
+  "name": "Monte Capro Lite Raptor",
+  "url": "https://www.biktrix.ca/products/monte-capro-lite-raptor",
+  "price": 5749.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7871874465989": {
+  "site": "Biktrix",
+  "name": "XDM Motor ASM w/ Cadence Spindle",
+  "url": "https://www.biktrix.ca/products/xdm-motor-asm-w-cadence-spindle",
+  "price": 650.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7827151716549": {
+  "site": "Biktrix",
+  "name": "RST Titan Fork - Takeoff",
+  "url": "https://www.biktrix.ca/products/rst-titan-fork-takeoff",
+  "price": 766.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7781436031173": {
+  "site": "Biktrix",
+  "name": "XD Duo Wheelset (135QR / 190TA)",
+  "url": "https://www.biktrix.ca/products/xd-duo-wheelset-135qr-190ta",
+  "price": 899.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7598053490885": {
+  "site": "Biktrix",
+  "name": "Bafang M600 Bare Motor - Refurbished",
+  "url": "https://www.biktrix.ca/products/bafang-m600-bare-motor-refurbished",
+  "price": 799.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7592026046661": {
+  "site": "Biktrix",
+  "name": "Frame - Ultra FS Pro 3 19\" Brushed Aluminum",
+  "url": "https://www.biktrix.ca/products/frame-ultra-fs-pro-3-19-brushed-aluminum",
+  "price": 950.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7558324617413": {
+  "site": "Biktrix",
+  "name": "Tranz X EDP01 Wireless Dropper Seatpost - 30.9",
+  "url": "https://www.biktrix.ca/products/tranz-x-edp01-wireless-dropper-seatpost-30-9",
+  "price": 959.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8328168079557": {
+  "site": "Biktrix",
+  "name": "Juggernaut Lite Plus",
+  "url": "https://www.biktrix.ca/products/juggernaut-lite-plus",
+  "price": 3599.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7558334021829": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra FS Pro 3",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-fs-pro-3-fat",
+  "price": 4999.0,
+  "compare_at": 6699.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8255709839557": {
+  "site": "Biktrix",
+  "name": "Swift Lite 4 Step-Over",
+  "url": "https://www.biktrix.ca/products/swift-lite-4-step-over",
+  "price": 2499.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8305404018885": {
+  "site": "Biktrix",
+  "name": "BTX Moto Volt 72",
+  "url": "https://www.biktrix.ca/products/btx-moto-volt-72",
+  "price": 6499.0,
+  "compare_at": 6499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6812546465989": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Duo 2 Step-Over",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-duo-2-step-over",
+  "price": 3349.0,
+  "compare_at": 6299.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6173950935237": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Duo 3 Step-Over",
+  "url": "https://www.biktrix.ca/products/ultra-duo-step-over-1000w-mid-drive",
+  "price": 3599.0,
+  "compare_at": 6499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8236805652677": {
+  "site": "Biktrix",
+  "name": "RogueHawk FS Step-Thru | 70V",
+  "url": "https://www.biktrix.ca/products/roguehawk-fs-step-thru",
+  "price": 3499.0,
+  "compare_at": 3999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7254110896325": {
+  "site": "Biktrix",
+  "name": "Juggernaut Classic Duo Step-Thru | 52V",
+  "url": "https://www.biktrix.ca/products/juggernaut-classic-duo-step-thru",
+  "price": 4099.0,
+  "compare_at": 4399.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6173950902469": {
+  "site": "Biktrix",
+  "name": "Juggernaut Classic Duo Step-Over | 52V",
+  "url": "https://www.biktrix.ca/products/duo-step-over-750w-mid-drive",
+  "price": 2188.0,
+  "compare_at": 4399.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8279249060037": {
+  "site": "Biktrix",
+  "name": "Stunner Lite 2 Step-Thru",
+  "url": "https://www.biktrix.ca/products/stunner-lite-2-step-thru",
+  "price": 2799.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8255710068933": {
+  "site": "Biktrix",
+  "name": "Swift Lite 4 Step-Thru",
+  "url": "https://www.biktrix.ca/products/swift-lite-4-step-thru",
+  "price": 2499.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6974203986117": {
+  "site": "Biktrix",
+  "name": "Monte Capro Ultra",
+  "url": "https://www.biktrix.ca/products/monte-capro-ultra",
+  "price": 6999.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8236805128389": {
+  "site": "Biktrix",
+  "name": "RogueHawk FS Step-Over | 70V",
+  "url": "https://www.biktrix.ca/products/roguehawk-fs-step-over",
+  "price": 3699.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7005708812485": {
+  "site": "Biktrix",
+  "name": "Dummy Bike Test Product",
+  "url": "https://www.biktrix.ca/products/dummy-product",
+  "price": 1500.0,
+  "compare_at": 15.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8087966220485": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Duo Pro | 52V",
+  "url": "https://www.biktrix.ca/products/ultra-duo-pro",
+  "price": 3999.0,
+  "compare_at": 4499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8087965794501": {
+  "site": "Biktrix",
+  "name": "Juggernaut Hub Duo Pro ST | 52V",
+  "url": "https://www.biktrix.ca/products/hub-duo-pro",
+  "price": 2999.0,
+  "compare_at": 3499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7626157326533": {
+  "site": "Biktrix",
+  "name": "Juggernaut XD Duo Step-Thru",
+  "url": "https://www.biktrix.ca/products/juggernaut-xd-step-thru",
+  "price": 6999.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8092852814021": {
+  "site": "Biktrix",
+  "name": "Stunner Lite",
+  "url": "https://www.biktrix.ca/products/stunner-lite",
+  "price": 2599.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8084608581829": {
+  "site": "Biktrix",
+  "name": "Biktrix September BOGO Bundle",
+  "url": "https://www.biktrix.ca/products/biktrix-september-bogo-bundle",
+  "price": 2299.0,
+  "compare_at": 4598.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8076750454981": {
+  "site": "Biktrix",
+  "name": "Swift CVT - Belt Drive",
+  "url": "https://www.biktrix.ca/products/swift-cvt",
+  "price": 2968.0,
+  "compare_at": 4099.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8021371125957": {
+  "site": "Biktrix",
+  "name": "BTX Moto Volt 60",
+  "url": "https://www.biktrix.ca/products/btx-moto",
+  "price": 4178.0,
+  "compare_at": 5999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7891112788165": {
+  "site": "Biktrix",
+  "name": "Kutty LT 3 | 52V",
+  "url": "https://www.biktrix.ca/products/kutty-lt-3",
+  "price": 2199.0,
+  "compare_at": 2499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:8009959997637": {
+  "site": "Biktrix",
+  "name": "Juggernaut XD Founders Edition",
+  "url": "https://www.biktrix.ca/products/juggernaut-xd-founders-edition",
+  "price": 6499.0,
+  "compare_at": 7299.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7871744934085": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Founders Edition",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-founders-edition",
+  "price": 4999.0,
+  "compare_at": 5799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7895628153029": {
+  "site": "Biktrix",
+  "name": "Stunner LT 8",
+  "url": "https://www.biktrix.ca/products/stunner-lt-8",
+  "price": 2599.0,
+  "compare_at": 2799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7736056447173": {
+  "site": "Biktrix",
+  "name": "Juggernaut FS XD Mullet",
+  "url": "https://www.biktrix.ca/products/juggernaut-xd-fs-mullet",
+  "price": 7499.0,
+  "compare_at": 8299.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7736056414405": {
+  "site": "Biktrix",
+  "name": "Juggernaut FS XD MTB",
+  "url": "https://www.biktrix.ca/products/juggernaut-xd-fs-mtb",
+  "price": 7499.0,
+  "compare_at": 8299.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7736056316101": {
+  "site": "Biktrix",
+  "name": "Juggernaut FS XD Fat",
+  "url": "https://www.biktrix.ca/products/juggernaut-xd-fs-fat",
+  "price": 7499.0,
+  "compare_at": 8299.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7584238993605": {
+  "site": "Biktrix",
+  "name": "DVO Diamond E2 - 27.5\", 170mm, 110x15mm",
+  "url": "https://www.biktrix.ca/products/dvo-diamond-e2-27-5-1-5-tapered-170mm-110bx15-blk",
+  "price": 740.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7584239190213": {
+  "site": "Biktrix",
+  "name": "Manitou Mezzer Pro Suspension Fork - 27.5\", 15 x 110mm",
+  "url": "https://www.biktrix.ca/products/manitou-mezzer-pro-27-5-1-5-tapered-110bx15-blk",
+  "price": 900.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7584239124677": {
+  "site": "Biktrix",
+  "name": "Manitou Mattoc Pro - 27.5\", 160mm, 110x15mm - Red",
+  "url": "https://www.biktrix.ca/products/manitou-mattoc-pro-27-5-1-5-tapered-160mm-110x15",
+  "price": 900.0,
+  "compare_at": 1400.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7584239059141": {
+  "site": "Biktrix",
+  "name": "Manitou Mastodon Comp Fork - 26\u201d/27.5\", 100mm, 150x15mm",
+  "url": "https://www.biktrix.ca/products/manitou-mastodon-comp-26_27-5-1-5-tapered-100mm-150x15",
+  "price": 799.0,
+  "compare_at": 980.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7468266750149": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Duo 4 Step-Over | 52V",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-duo-4-step-over",
+  "price": 3799.0,
+  "compare_at": 4799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7635857539269": {
+  "site": "Biktrix",
+  "name": "Swift Step Thru 3",
+  "url": "https://www.biktrix.ca/products/swift-step-thru-3",
+  "price": 2599.0,
+  "compare_at": 2799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7635858981061": {
+  "site": "Biktrix",
+  "name": "Swift Step Over 3",
+  "url": "https://www.biktrix.ca/products/swift-step-over-3",
+  "price": 2599.0,
+  "compare_at": 2799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7635865993413": {
+  "site": "Biktrix",
+  "name": "Juggernaut FS Step-Thru MTB",
+  "url": "https://www.biktrix.ca/products/juggernaut-fs-step-thru-mtb",
+  "price": 4699.0,
+  "compare_at": 5949.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7635865764037": {
+  "site": "Biktrix",
+  "name": "Juggernaut FS Step-Thru Fat",
+  "url": "https://www.biktrix.ca/products/juggernaut-fs-step-thru-fat",
+  "price": 4699.0,
+  "compare_at": 5949.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7558447136965": {
+  "site": "Biktrix",
+  "name": "Super Challenger",
+  "url": "https://www.biktrix.ca/products/super-challenger",
+  "price": 4499.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7545175507141": {
+  "site": "Biktrix",
+  "name": "Tranz X EDP01 Wireless Dropper Seatpost",
+  "url": "https://www.biktrix.ca/products/tranz-x-edp01-wireless-dropper-seatpost-31-6-170mm",
+  "price": 749.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7558336610501": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra FS Pro 3 Mullet",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-fs-pro-3-mullet",
+  "price": 5599.0,
+  "compare_at": 6699.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7558337921221": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra FS Pro 3 MTB",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-fs-pro-3-mtb",
+  "price": 4999.0,
+  "compare_at": 5999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7509711421637": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra FS Pro 3 Cruise",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-fs-pro-3-cruise",
+  "price": 4899.0,
+  "compare_at": 6199.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7477298757829": {
+  "site": "Biktrix",
+  "name": "Monte Capro Ultra 2 Boost",
+  "url": "https://www.biktrix.ca/products/monte-capro-ultra-2-boost",
+  "price": 6699.0,
+  "compare_at": 6999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6861131710661": {
+  "site": "Biktrix",
+  "name": "RST Renegade Fat bike Fork",
+  "url": "https://www.biktrix.ca/products/rst-renegade-fork",
+  "price": 649.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7338966384837": {
+  "site": "Biktrix",
+  "name": "Rockshox Yari RC Fork",
+  "url": "https://www.biktrix.ca/products/fork-rockshox-yari-boost",
+  "price": 1049.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7276717867205": {
+  "site": "Biktrix",
+  "name": "RST Titan Fork",
+  "url": "https://www.biktrix.ca/products/rst-titan-fork",
+  "price": 899.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7219967197381": {
+  "site": "Biktrix",
+  "name": "[Select] Fork Options (Fork + Hub)",
+  "url": "https://www.biktrix.ca/products/150mm-wren-fork-15-36disc-front-hub",
+  "price": 699.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7458728149189": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Eagle 2",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-eagle-2",
+  "price": 6499.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7458747809989": {
+  "site": "Biktrix",
+  "name": "Juggernaut XD Eagle",
+  "url": "https://www.biktrix.ca/products/juggernaut-xd-eagle",
+  "price": 7999.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7428333568197": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Duo 4 Step-Thru | 52V",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-duo-4-step-thru",
+  "price": 3799.0,
+  "compare_at": 4799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7210384228549": {
+  "site": "Biktrix",
+  "name": "Bafang M600 Bare Motor",
+  "url": "https://www.biktrix.ca/products/motor-m600",
+  "price": 1199.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6196810940613": {
+  "site": "Biktrix",
+  "name": "Bafang BBS02 52V 750W Bare Motor w/taillight wire",
+  "url": "https://www.biktrix.ca/products/motor-bbs02-48v-750w",
+  "price": 999.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7375492186309": {
+  "site": "Biktrix",
+  "name": "Stunner LT 7",
+  "url": "https://www.biktrix.ca/products/stunner-lt-7",
+  "price": 2599.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6909658235077": {
+  "site": "Biktrix",
+  "name": "Cane Creek Helm 27.5\" Fork",
+  "url": "https://www.biktrix.ca/products/fork-cane-creek-helm-27-5-black",
+  "price": 1200.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6196923760837": {
+  "site": "Biktrix",
+  "name": "Bafang M620/G510 Bare Ultra Motor - UART",
+  "url": "https://www.biktrix.ca/products/ultra-motor-uart",
+  "price": 899.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6961613865157": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Beast 1",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-beast-1",
+  "price": 5199.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7360515899589": {
+  "site": "Biktrix",
+  "name": "Stunner Step-Over 6",
+  "url": "https://www.biktrix.ca/products/stunner-step-over-6",
+  "price": 2999.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7348259979461": {
+  "site": "Biktrix",
+  "name": "Swift X",
+  "url": "https://www.biktrix.ca/products/swift-x",
+  "price": 2599.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7196921364677": {
+  "site": "Biktrix",
+  "name": "Juggernaut Hub Duo Small Step-Thru | 52V",
+  "url": "https://www.biktrix.ca/products/juggernaut-hub-duo-small-step-thru",
+  "price": 2999.0,
+  "compare_at": 3499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6766215921861": {
+  "site": "Biktrix",
+  "name": "27.5x3 Wheelset 150TA F / 190QR R - Oval Cutouts",
+  "url": "https://www.biktrix.ca/products/wheelset-27-5-x-3-150-ta-190-qr",
+  "price": 699.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6191425749189": {
+  "site": "Biktrix",
+  "name": "Wren Suspension Fork",
+  "url": "https://www.biktrix.ca/products/wren-suspension-fork-150mm",
+  "price": 849.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7273373335749": {
+  "site": "Biktrix",
+  "name": "Juggernaut XD Duo Step-Over",
+  "url": "https://www.biktrix.ca/products/juggernaut-xd-duo",
+  "price": 6999.0,
+  "compare_at": 7799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7247035203781": {
+  "site": "Biktrix",
+  "name": "Swift Lite 3 Step-Thru",
+  "url": "https://www.biktrix.ca/products/swift-lite-step-thru-3",
+  "price": 2299.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7237639798981": {
+  "site": "Biktrix",
+  "name": "Challenger 2",
+  "url": "https://www.biktrix.ca/products/challenger-2",
+  "price": 2199.0,
+  "compare_at": 2499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7228645933253": {
+  "site": "Biktrix",
+  "name": "Stunner Step-Thru 6",
+  "url": "https://www.biktrix.ca/products/stunner-step-thru-6",
+  "price": 2999.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7167411945669": {
+  "site": "Biktrix",
+  "name": "Hidden Batteries for Duo, FS Pro Series & Stunner X 6",
+  "url": "https://www.biktrix.ca/products/hidden-battery",
+  "price": 799.0,
+  "compare_at": 1099.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7170458910917": {
+  "site": "Biktrix",
+  "name": "Dorado Batteries for Juggernaut Classic, Stunner, Swift Series",
+  "url": "https://www.biktrix.ca/products/replacement-dorado-batteries",
+  "price": 649.0,
+  "compare_at": 1049.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7155214614725": {
+  "site": "Biktrix",
+  "name": "Kutty X 2",
+  "url": "https://www.biktrix.ca/products/kutty-x-2",
+  "price": 2199.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7150322843845": {
+  "site": "Biktrix",
+  "name": "Stunner X 6",
+  "url": "https://www.biktrix.ca/products/stunner-x-6",
+  "price": 2599.0,
+  "compare_at": 3499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7109266997445": {
+  "site": "Biktrix",
+  "name": "Skycap 2",
+  "url": "https://www.biktrix.ca/products/skycap-2",
+  "price": 2299.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6585574785221": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra FS Pro",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-fs-pro",
+  "price": 4349.0,
+  "compare_at": 5499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7121240981701": {
+  "site": "Biktrix",
+  "name": "Juggernaut Classic 9",
+  "url": "https://www.biktrix.ca/products/juggernaut-classic-9",
+  "price": 2299.0,
+  "compare_at": 3199.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7101950296261": {
+  "site": "Biktrix",
+  "name": "Swift Step-Thru 2 Special",
+  "url": "https://www.biktrix.ca/products/swift-step-thru-2-special",
+  "price": 2849.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7101946462405": {
+  "site": "Biktrix",
+  "name": "Swift Step-Over 2 Special",
+  "url": "https://www.biktrix.ca/products/swift-step-over-2-special",
+  "price": 1849.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7101880991941": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Duo 3 Step-Over Special",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-duo-3-step-over-special",
+  "price": 4199.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7067745616069": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Duo 3 Step-Over Sale",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-duo-3-step-over-sale",
+  "price": 4699.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7050789978309": {
+  "site": "Biktrix",
+  "name": "Kutty FS",
+  "url": "https://www.biktrix.ca/products/kutty-fs",
+  "price": 2199.0,
+  "compare_at": 2199.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:7035704279237": {
+  "site": "Biktrix",
+  "name": "Monte Capro Lite",
+  "url": "https://www.biktrix.ca/products/monte-capro-lite",
+  "price": 5399.0,
+  "compare_at": 6499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6994065096901": {
+  "site": "Biktrix",
+  "name": "Stunner LT 6 Large",
+  "url": "https://www.biktrix.ca/products/stunner-lt-large",
+  "price": 2999.0,
+  "compare_at": 2999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6806661890245": {
+  "site": "Biktrix",
+  "name": "Swift Step-Thru 2",
+  "url": "https://www.biktrix.ca/products/swift-step-thru-2",
+  "price": 1867.0,
+  "compare_at": 2599.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:5520563470490": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Beast 2",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-beast",
+  "price": 4799.0,
+  "compare_at": 6099.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6173950836933": {
+  "site": "Biktrix",
+  "name": "Juggernaut Hub Duo Step-Over | 52V",
+  "url": "https://www.biktrix.ca/products/hub-duo-step-over",
+  "price": 2799.0,
+  "compare_at": 3499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6173950738629": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Duo 3 ST",
+  "url": "https://www.biktrix.ca/products/ultra-duo-step-thru-1000w-mid-drive",
+  "price": 2999.0,
+  "compare_at": 4799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:6173950443717": {
+  "site": "Biktrix",
+  "name": "Juggernaut Hub Duo Step-Thru | 52V",
+  "url": "https://www.biktrix.ca/products/hub-duo-step-thru",
+  "price": 2799.0,
+  "compare_at": 3499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:5240883839130": {
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Eagle",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-eagle",
+  "price": 5599.0,
+  "compare_at": 5799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Biktrix:4413838393416": {
+  "site": "Biktrix",
+  "name": "Stunner Step-Over 5",
+  "url": "https://www.biktrix.ca/products/2020-stunner-step-over",
+  "price": 3499.0,
+  "compare_at": 3899.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:10939661812024": {
+  "site": "Voltbike",
+  "name": "Yukon Step-Thru White(Pre-Owned)",
+  "url": "https://voltbike.com/products/yukon-step-thru-whitepre-owned",
+  "price": 1300.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881805820216": {
+  "site": "Voltbike",
+  "name": "Bravo Core",
+  "url": "https://voltbike.com/products/bravo-core",
+  "price": 2699.0,
+  "compare_at": 3209.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:10749424959800": {
+  "site": "Voltbike",
+  "name": "Elegant V2 Lite",
+  "url": "https://voltbike.com/products/elegant-lite",
+  "price": 1799.0,
+  "compare_at": 2299.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:10676545126712": {
+  "site": "Voltbike",
+  "name": "Mariner Lite",
+  "url": "https://voltbike.com/products/mariner-lite",
+  "price": 1499.0,
+  "compare_at": 1899.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:10539296555320": {
+  "site": "Voltbike",
+  "name": "FatBack",
+  "url": "https://voltbike.com/products/fatback",
+  "price": 2249.0,
+  "compare_at": 2659.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:10533739823416": {
+  "site": "Voltbike",
+  "name": "Thule Vero",
+  "url": "https://voltbike.com/products/thule-vero",
+  "price": 1599.95,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:10190041448760": {
+  "site": "Voltbike",
+  "name": "Bafang M620 Ultra Mid-Drive Motor",
+  "url": "https://voltbike.com/products/bafang-m620-ultra-mid-drive-motor",
+  "price": 1099.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:10181648580920": {
+  "site": "Voltbike",
+  "name": "Trio V2",
+  "url": "https://voltbike.com/products/trio-v2",
+  "price": 2849.0,
+  "compare_at": 3199.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:10160433660216": {
+  "site": "Voltbike",
+  "name": "Kodiak V2",
+  "url": "https://voltbike.com/products/kodiak-v2",
+  "price": 2149.0,
+  "compare_at": 2599.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:9925598019896": {
+  "site": "Voltbike",
+  "name": "Thule OutPace",
+  "url": "https://voltbike.com/products/thule-outpace",
+  "price": 799.95,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:9925580751160": {
+  "site": "Voltbike",
+  "name": "Thule Verse",
+  "url": "https://voltbike.com/products/thule-verse",
+  "price": 1299.95,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:9866268803384": {
+  "site": "Voltbike",
+  "name": "Mid-Drive Motor Bafang M600",
+  "url": "https://voltbike.com/products/mid-drive-motor-bafang-m600",
+  "price": 1099.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:9865970319672": {
+  "site": "Voltbike",
+  "name": "Royale",
+  "url": "https://voltbike.com/products/royale",
+  "price": 2349.0,
+  "compare_at": 2999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:9638546440504": {
+  "site": "Voltbike",
+  "name": "Thule Epos",
+  "url": "https://voltbike.com/products/thule-epos",
+  "price": 1599.95,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:9305588629816": {
+  "site": "Voltbike",
+  "name": "Outback V2",
+  "url": "https://voltbike.com/products/outback-v2",
+  "price": 2299.0,
+  "compare_at": 2799.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881808736568": {
+  "site": "Voltbike",
+  "name": "Yukon Elite Step-Thru",
+  "url": "https://voltbike.com/products/yukon-elite-step-thru",
+  "price": 2899.0,
+  "compare_at": 3399.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8927614468408": {
+  "site": "Voltbike",
+  "name": "Yukon V2",
+  "url": "https://voltbike.com/products/yukon-v2",
+  "price": 1999.0,
+  "compare_at": 2499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8883668123960": {
+  "site": "Voltbike",
+  "name": "Kodiak",
+  "url": "https://voltbike.com/products/kodiak",
+  "price": 2049.0,
+  "compare_at": 2400.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881867587896": {
+  "site": "Voltbike",
+  "name": "Bravo",
+  "url": "https://voltbike.com/products/bravo",
+  "price": 1849.0,
+  "compare_at": 2299.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881866375480": {
+  "site": "Voltbike",
+  "name": "Yukon 750 Limited",
+  "url": "https://voltbike.com/products/yukon-750-limited",
+  "price": 1949.0,
+  "compare_at": 2359.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881866342712": {
+  "site": "Voltbike",
+  "name": "Elegant",
+  "url": "https://voltbike.com/products/elegant",
+  "price": 1849.0,
+  "compare_at": 2359.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881809916216": {
+  "site": "Voltbike",
+  "name": "Venture Step-Thru",
+  "url": "https://voltbike.com/products/venture-step-thru",
+  "price": 2699.0,
+  "compare_at": 3149.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881808441656": {
+  "site": "Voltbike",
+  "name": "Thule T2 Pro XTR Add-On",
+  "url": "https://voltbike.com/products/thule-t2-pro-xt-add-on",
+  "price": 799.95,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881808277816": {
+  "site": "Voltbike",
+  "name": "Thule T2 Pro XTR",
+  "url": "https://voltbike.com/products/thule-t2-pro-xtr",
+  "price": 999.95,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881808245048": {
+  "site": "Voltbike",
+  "name": "Thule EasyFold XT",
+  "url": "https://voltbike.com/products/thule-easyfold-xt",
+  "price": 1399.95,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881807130936": {
+  "site": "Voltbike",
+  "name": "Mariner V2",
+  "url": "https://voltbike.com/products/mariner-v2",
+  "price": 1899.0,
+  "compare_at": 2349.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881806934328": {
+  "site": "Voltbike",
+  "name": "Venture",
+  "url": "https://voltbike.com/products/venture",
+  "price": 2699.0,
+  "compare_at": 3149.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881806704952": {
+  "site": "Voltbike",
+  "name": "Yukon V2 Step-Thru",
+  "url": "https://voltbike.com/products/yukon-v2-step-thru",
+  "price": 1999.0,
+  "compare_at": 2499.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881806639416": {
+  "site": "Voltbike",
+  "name": "Elegant V2",
+  "url": "https://voltbike.com/products/elegant-v2",
+  "price": 1949.0,
+  "compare_at": 2899.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881806573880": {
+  "site": "Voltbike",
+  "name": "Bravo V2",
+  "url": "https://voltbike.com/products/bravo-v2",
+  "price": 1949.0,
+  "compare_at": 2449.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881805852984": {
+  "site": "Voltbike",
+  "name": "Yukon Core",
+  "url": "https://voltbike.com/products/yukon-core",
+  "price": 2899.0,
+  "compare_at": 3299.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881805427000": {
+  "site": "Voltbike",
+  "name": "Yukon Step-Thru",
+  "url": "https://voltbike.com/products/yukon-step-through",
+  "price": 1949.0,
+  "compare_at": 2409.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881804214584": {
+  "site": "Voltbike",
+  "name": "Outback",
+  "url": "https://voltbike.com/products/outback",
+  "price": 2249.0,
+  "compare_at": 2659.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881803329848": {
+  "site": "Voltbike",
+  "name": "Trio",
+  "url": "https://voltbike.com/products/trio",
+  "price": 2499.0,
+  "compare_at": 2999.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Voltbike:8881803231544": {
+  "site": "Voltbike",
+  "name": "Enduro",
+  "url": "https://voltbike.com/products/enduro",
+  "price": 2749.0,
+  "compare_at": 3159.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9452359155931": {
+  "site": "Envo Drive",
+  "name": "D35 Series",
+  "url": "https://envodrive.com/products/d35-series",
+  "price": 1795.5,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9427135070427": {
+  "site": "Envo Drive",
+  "name": "Envo Electric Boat 380",
+  "url": "https://envodrive.com/products/envo-electric-boat-380",
+  "price": 4994.75,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8523733336283": {
+  "site": "Envo Drive",
+  "name": "ENVO Flex Overland",
+  "url": "https://envodrive.com/products/envo-flex-overland-canada-edition",
+  "price": 2379.0,
+  "compare_at": 3923.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9421148651739": {
+  "site": "Envo Drive",
+  "name": "ENVO UP20 Ride-On Electric Transporter Platform",
+  "url": "https://envodrive.com/products/envo-up20-ride-on-electric-transporter-platform",
+  "price": 12871.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9421115687131": {
+  "site": "Envo Drive",
+  "name": "ENVO UT21 Electric Golf Cart",
+  "url": "https://envodrive.com/products/envo-ut21-electric-golf-cart",
+  "price": 15500.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9421090128091": {
+  "site": "Envo Drive",
+  "name": "ENVO QC21 Electric Cargo Quadricycle",
+  "url": "https://envodrive.com/products/envo-qc21-electric-cargo-quadricycle",
+  "price": 15700.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9421055033563": {
+  "site": "Envo Drive",
+  "name": "ENVO QC20 Electric Quadricycle eBike",
+  "url": "https://envodrive.com/products/envo-qc20-electric-quadricycle-ebike",
+  "price": 16113.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9417109995739": {
+  "site": "Envo Drive",
+  "name": "ENVO GC20 Electric Buggy Go-Kart",
+  "url": "https://envodrive.com/products/envo-gc20-electric-buggy-go-kart",
+  "price": 12621.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9416988229851": {
+  "site": "Envo Drive",
+  "name": "ENVO LV20 Electric Microcar",
+  "url": "https://envodrive.com/products/envo-lv20-electric-microcar-lsv",
+  "price": 16549.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9416840642779": {
+  "site": "Envo Drive",
+  "name": "ENVO AT23 Compact Electric Side-by-Side UTV",
+  "url": "https://envodrive.com/products/envo-at23-electric-side-by-side-utv-sxs",
+  "price": 15864.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9416670281947": {
+  "site": "Envo Drive",
+  "name": "Envo AT20 Electric All-terrain Vehicle",
+  "url": "https://envodrive.com/products/envo-at20-electric-atv-e-quad",
+  "price": 15303.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9337838469339": {
+  "site": "Envo Drive",
+  "name": "ENVO Stax DropBar",
+  "url": "https://envodrive.com/products/envo-stax-dropbar",
+  "price": 2679.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9278086578395": {
+  "site": "Envo Drive",
+  "name": "ENVO U50 Family Electric Bike",
+  "url": "https://envodrive.com/products/envo-u50-family-cargo-electric-bike",
+  "price": 2679.0,
+  "compare_at": 0.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9177250201819": {
+  "site": "Envo Drive",
+  "name": "Moonbike",
+  "url": "https://envodrive.com/products/moonbike",
+  "price": 11999.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8847374057691": {
+  "site": "Envo Drive",
+  "name": "ENVO M50 - Electric Mountain Bike",
+  "url": "https://envodrive.com/products/envo-m50-electric-mountain-bike",
+  "price": 4479.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9172956414171": {
+  "site": "Envo Drive",
+  "name": "Track",
+  "url": "https://envodrive.com/products/track",
+  "price": 785.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9172955234523": {
+  "site": "Envo Drive",
+  "name": "Moonbike Motor - 3KW",
+  "url": "https://envodrive.com/products/moonbike-motor-3kw",
+  "price": 643.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9172955103451": {
+  "site": "Envo Drive",
+  "name": "Moonbike Fork - X Fusion Trace 36",
+  "url": "https://envodrive.com/products/moobike-fork-x-fusion-trace-36",
+  "price": 628.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9172954153179": {
+  "site": "Envo Drive",
+  "name": "Maintenance Package for 2 Moonbikes",
+  "url": "https://envodrive.com/products/maintenance-package-for-2-moonbikes",
+  "price": 1855.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9165964804315": {
+  "site": "Envo Drive",
+  "name": "Motor M230 with torque sensor",
+  "url": "https://envodrive.com/products/01-00044",
+  "price": 1200.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9165963624667": {
+  "site": "Envo Drive",
+  "name": "Moonbike Fork - X Fusion Trace 36",
+  "url": "https://envodrive.com/products/prt1025",
+  "price": 632.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9137281171675": {
+  "site": "Envo Drive",
+  "name": "Frame Welded Subassembly V31 Frame SA",
+  "url": "https://envodrive.com/products/03-00136",
+  "price": 715.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:9002485940443": {
+  "site": "Envo Drive",
+  "name": "ENVO X50 Electric Bike",
+  "url": "https://envodrive.com/products/envo-x50-electric-bike",
+  "price": 3229.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:7748032463067": {
+  "site": "Envo Drive",
+  "name": "ENVO Stax Electric Road Bike",
+  "url": "https://envodrive.com/products/envo-stax-electric-road-bike",
+  "price": 2479.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8313886277851": {
+  "site": "Envo Drive",
+  "name": "ENVO D50 - Electric Hardtail Mountain Bike",
+  "url": "https://envodrive.com/products/envo-d50-electric-hardtail-mountain-bike",
+  "price": 3299.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8734817419483": {
+  "site": "Envo Drive",
+  "name": "500W/750W Rear Geared Hub Motor-Customized for Snowkart",
+  "url": "https://envodrive.com/products/75ccsk",
+  "price": 600.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8734817386715": {
+  "site": "Envo Drive",
+  "name": "Motor for Flex Urban/Trike",
+  "url": "https://envodrive.com/products/mfut",
+  "price": 605.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8734817353947": {
+  "site": "Envo Drive",
+  "name": "Rear Hub Motor for Flex Overland",
+  "url": "https://envodrive.com/products/mfo",
+  "price": 605.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8734817321179": {
+  "site": "Envo Drive",
+  "name": "500W/750W Front Geared Hub Motor-Fat Rim 26\"",
+  "url": "https://envodrive.com/products/75f26fat",
+  "price": 605.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8734817157339": {
+  "site": "Envo Drive",
+  "name": "Folding Bike 20in with or w/o Electric Motor-Non Electric Folding Bike",
+  "url": "https://envodrive.com/products/fldbk20",
+  "price": 699.99,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8734817124571": {
+  "site": "Envo Drive",
+  "name": "500W/750W Rear Geared Hub Motor-Fat Rim 26\"",
+  "url": "https://envodrive.com/products/75c26fat",
+  "price": 715.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8734816960731": {
+  "site": "Envo Drive",
+  "name": "EVO Folding Trike 24in - Non Electric Trike",
+  "url": "https://envodrive.com/products/fldtrk24",
+  "price": 849.99,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8734816895195": {
+  "site": "Envo Drive",
+  "name": "1000 W Rear Direct Hub Motor",
+  "url": "https://envodrive.com/products/v7-u68i-zrdz",
+  "price": 929.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8734816862427": {
+  "site": "Envo Drive",
+  "name": "1000 W Rear Direct Hub Motor",
+  "url": "https://envodrive.com/products/dhbmtr1000w",
+  "price": 929.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8734816829659": {
+  "site": "Envo Drive",
+  "name": "ATV Motor",
+  "url": "https://envodrive.com/products/atvmot-1",
+  "price": 950.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8734816796891": {
+  "site": "Envo Drive",
+  "name": "ATV Gen 2 Motor",
+  "url": "https://envodrive.com/products/atvmot",
+  "price": 950.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8250351681755": {
+  "site": "Envo Drive",
+  "name": "ENVO Flex Overland",
+  "url": "https://envodrive.com/products/envo-flex-overland",
+  "price": 2379.0,
+  "compare_at": 3923.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8155107131611": {
+  "site": "Envo Drive",
+  "name": "Veemo LT (Coming Soon)",
+  "url": "https://envodrive.com/products/veemo-lt",
+  "price": 7399.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8097549025499": {
+  "site": "Envo Drive",
+  "name": "ENVO Stax Pro",
+  "url": "https://envodrive.com/products/envo-stax-pro-electric-road-bike",
+  "price": 2979.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8062016487643": {
+  "site": "Envo Drive",
+  "name": "Veemo SE",
+  "url": "https://envodrive.com/products/veemo",
+  "price": 9799.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8009418834139": {
+  "site": "Envo Drive",
+  "name": "ENVO ST50 Electric Bike",
+  "url": "https://envodrive.com/products/envo-st50-electric-bike",
+  "price": 2679.0,
+  "compare_at": 2679.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:8006461587675": {
+  "site": "Envo Drive",
+  "name": "ENVO D50 Electric Bike",
+  "url": "https://envodrive.com/products/envo-d50-electric-bike",
+  "price": 2679.0,
+  "compare_at": 2679.0,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:7944637120731": {
+  "site": "Envo Drive",
+  "name": "ENVO Cargo Trike",
+  "url": "https://envodrive.com/products/envo-flex-cargo",
+  "price": 11750.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:7910127272155": {
+  "site": "Envo Drive",
+  "name": "Electric All Terrain Vehicle (e-ATV)",
+  "url": "https://envodrive.com/products/envo-electric-all-terrain-vehicle-e-atv",
+  "price": 14799.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:7497934799067": {
+  "site": "Envo Drive",
+  "name": "ENVO Flex Overland",
+  "url": "https://envodrive.com/products/envo-flex-overland-2022",
+  "price": 3429.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:7497934733531": {
+  "site": "Envo Drive",
+  "name": "Flex Urban Electric Bike",
+  "url": "https://envodrive.com/products/envo-flex-urban",
+  "price": 2799.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:7497933488347": {
+  "site": "Envo Drive",
+  "name": "500W/750W Rear Geared Hub Motor",
+  "url": "https://envodrive.com/products/500w-750w-rear-geared-hub-motor",
+  "price": 635.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:7497933422811": {
+  "site": "Envo Drive",
+  "name": "Rear Hub Motor (500W)",
+  "url": "https://envodrive.com/products/rear-hub-motor-500w",
+  "price": 605.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:7497933160667": {
+  "site": "Envo Drive",
+  "name": "ENVO Lynx 20\" Foldable Electric Bike",
+  "url": "https://envodrive.com/products/envo-lynx-20",
+  "price": 2259.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:7497932570843": {
+  "site": "Envo Drive",
+  "name": "Electric SnowKart",
+  "url": "https://envodrive.com/products/envo-electric-snowkart",
+  "price": 5879.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ },
+ "Envo Drive:7497932505307": {
+  "site": "Envo Drive",
+  "name": "Lynx 16\"",
+  "url": "https://envodrive.com/products/envo-lynx-16",
+  "price": 1399.0,
+  "compare_at": null,
+  "first_seen": "2026-12-08T20:52:56+00:00",
+  "last_seen": "2026-12-08T20:52:56+00:00",
+  "last_changed": null
+ }
+}
