@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Ebike Price Tracker</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a1a;--mut:#6b7280;--line:#e5e7eb;--up:#b91c1c;--down:#15803d}
+@media(prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--mut:#9ca3af;--line:#2d2d2d;--up:#f87171;--down:#4ade80}}
+body{font:15px system-ui,sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:20px;max-width:1100px;margin:auto}
+h1{font-size:22px;margin:0 0 4px}.mut{color:var(--mut)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+input,select,button{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg)}
+button.on{border-color:var(--fg);font-weight:600}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td.n,th.n{text-align:right}th{cursor:pointer;color:var(--mut);font-weight:500}
+td.name{white-space:normal;min-width:200px}a{color:inherit}.up{color:var(--up)}.down{color:var(--down)}
+</style></head><body>
+<h1>Ebike Price Tracker</h1><div class="mut" id="meta">Loading…</div>
+<div class="bar">
+<button id="t1" class="on">Price changes</button><button id="t2">All products</button>
+<select id="site"><option value="">All sites</option></select>
+<input id="q" placeholder="Search product…">
+</div>
+<div class="wrap"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+<script>
+const $=id=>document.getElementById(id);
+let changes=[],products=[],tab=1,sort={k:null,d:-1};
+const money=n=>n==null?'':'$'+Number(n).toLocaleString('en-CA',{minimumFractionDigits:2,maximumFractionDigits:2});
+const date=s=>s?new Date(s).toLocaleString('en-CA',{dateStyle:'medium',timeStyle:'short'}):'';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const COLS={1:[['date','Date changed'],['site','Site'],['name','Product'],['previous_price','Previous','n'],['new_price','New','n'],['change','Change','n'],['change_pct','%','n']],
+2:[['site','Site'],['name','Product'],['price','Current price','n'],['compare_at','List price','n'],['last_changed','Last changed']]};
+async function load(){
+  try{
+    const [c,p,m]=await Promise.all(['changes','products','meta'].map(f=>fetch(`data/${f}.json`).then(r=>r.ok?r.json():null).catch(()=>null)));
+    changes=c||[];products=Object.values(p||{});
+    $('meta').textContent=m?`Last checked ${date(m.last_run)} · ${products.length} products tracked · ${changes.length} price changes`:'No data yet — run scraper.py first.';
+    const sites=[...new Set(products.map(x=>x.site))].sort();
+    $('site').innerHTML='<option value="">All sites</option>'+sites.map(s=>`<option>${esc(s)}</option>`).join('');
+  }catch(e){$('meta').textContent='Could not load data (serve over http, not file://).'}
+  render();
+}
+function render(){
+  const cols=COLS[tab],site=$('site').value,q=$('q').value.toLowerCase();
+  let rows=(tab==1?changes:products).filter(r=>(!site||r.site==site)&&(!q||r.name.toLowerCase().includes(q)));
+  const k=sort.k||(tab==1?'date':'name'),d=sort.k?sort.d:(tab==1?-1:1);
+  rows=[...rows].sort((a,b)=>(a[k]>b[k]?1:a[k]<b[k]?-1:0)*d);
+  $('head').innerHTML='<tr>'+cols.map(([k,l,n])=>`<th class="${n||''}" data-k="${k}">${l}</th>`).join('')+'</tr>';
+  $('body').innerHTML=rows.length?rows.map(r=>'<tr>'+cols.map(([k,,n])=>{
+    let v=r[k];
+    if(k=='name')return `<td class="name"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(v)}</a></td>`;
+    if(k=='date'||k=='last_changed')return `<td>${date(v)||'—'}</td>`;
+    if(k=='change')return `<td class="n ${v>0?'up':'down'}">${v>0?'+':'−'}${money(Math.abs(v))}</td>`;
+    if(k=='change_pct')return `<td class="n ${v>0?'up':'down'}">${v>0?'+':''}${v.toFixed(1)}%</td>`;
+    if(n)return `<td class="n">${money(v)}</td>`;
+    return `<td>${esc(v??'')}</td>`}).join('')+'</tr>').join('')
+    :`<tr><td colspan="${cols.length}" class="mut">${tab==1?'No price changes recorded yet.':'No products.'}</td></tr>`;
+}
+$('head').onclick=e=>{const k=e.target.dataset.k;if(!k)return;sort={k,d:sort.k==k?-sort.d:1};render()};
+$('site').onchange=$('q').oninput=render;
+[1,2].forEach(n=>$('t'+n).onclick=()=>{tab=n;sort={k:null,d:-1};$('t1').className=n==1?'on':'';$('t2').className=n==2?'on':'';render()});
+load();
+</script></body></html>
