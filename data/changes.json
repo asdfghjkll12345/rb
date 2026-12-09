@@ -1,1 +1,12 @@
-[]
+[
+ {
+  "date": "2026-12-09T14:51:34+00:00",
+  "site": "Aventon",
+  "name": "Aventon Mid-Drive Motor",
+  "url": "https://www.aventon.com/en-ca/products/aventon-mid-drive-motor",
+  "previous_price": 1073.03,
+  "new_price": 1072.08,
+  "change": -0.95,
+  "change_pct": -0.09
+ }
+]
