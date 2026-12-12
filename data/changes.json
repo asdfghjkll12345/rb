@@ -28,5 +28,15 @@
   "new_price": 1081.49,
   "change": 2.67,
   "change_pct": 0.25
+ },
+ {
+  "date": "2026-12-12T14:22:31+00:00",
+  "site": "Aventon",
+  "name": "Aventon Mid-Drive Motor",
+  "url": "https://www.aventon.com/en-ca/products/aventon-mid-drive-motor",
+  "previous_price": 1081.49,
+  "new_price": 1082.96,
+  "change": 1.47,
+  "change_pct": 0.14
  }
 ]
