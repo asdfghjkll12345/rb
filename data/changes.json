@@ -38,5 +38,25 @@
   "new_price": 1082.96,
   "change": 1.47,
   "change_pct": 0.14
+ },
+ {
+  "date": "2026-12-13T14:24:25+00:00",
+  "site": "Aventon",
+  "name": "SRAM Suspension Fork",
+  "url": "https://www.aventon.com/en-ca/products/sram-suspension-fork",
+  "previous_price": 631.96,
+  "new_price": 632.08,
+  "change": 0.12,
+  "change_pct": 0.02
+ },
+ {
+  "date": "2026-12-13T14:24:25+00:00",
+  "site": "Aventon",
+  "name": "Aventon Mid-Drive Motor",
+  "url": "https://www.aventon.com/en-ca/products/aventon-mid-drive-motor",
+  "previous_price": 1082.96,
+  "new_price": 1083.17,
+  "change": 0.21,
+  "change_pct": 0.02
  }
 ]
