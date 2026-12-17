@@ -288,5 +288,55 @@
   "new_price": 4879.0,
   "change": -1000.0,
   "change_pct": -17.01
+ },
+ {
+  "date": "2026-12-17T13:50:30+00:00",
+  "site": "Aventon",
+  "name": "SRAM Suspension Fork",
+  "url": "https://www.aventon.com/en-ca/products/sram-suspension-fork",
+  "previous_price": 635.06,
+  "new_price": 634.64,
+  "change": -0.42,
+  "change_pct": -0.07
+ },
+ {
+  "date": "2026-12-17T13:50:30+00:00",
+  "site": "Aventon",
+  "name": "Aventon Mid-Drive Motor",
+  "url": "https://www.aventon.com/en-ca/products/aventon-mid-drive-motor",
+  "previous_price": 1088.27,
+  "new_price": 1087.54,
+  "change": -0.73,
+  "change_pct": -0.07
+ },
+ {
+  "date": "2026-12-17T13:50:30+00:00",
+  "site": "Biktrix",
+  "name": "Monte Capro Ultra",
+  "url": "https://www.biktrix.ca/products/monte-capro-ultra",
+  "previous_price": 6999.0,
+  "new_price": 5766.0,
+  "change": -1233.0,
+  "change_pct": -17.62
+ },
+ {
+  "date": "2026-12-17T13:50:30+00:00",
+  "site": "Biktrix",
+  "name": "Stunner LT 8",
+  "url": "https://www.biktrix.ca/products/stunner-lt-8",
+  "previous_price": 2599.0,
+  "new_price": 1987.0,
+  "change": -612.0,
+  "change_pct": -23.55
+ },
+ {
+  "date": "2026-12-17T13:50:30+00:00",
+  "site": "Biktrix",
+  "name": "Monte Capro Ultra 2 Boost",
+  "url": "https://www.biktrix.ca/products/monte-capro-ultra-2-boost",
+  "previous_price": 6699.0,
+  "new_price": 5766.0,
+  "change": -933.0,
+  "change_pct": -13.93
  }
 ]
