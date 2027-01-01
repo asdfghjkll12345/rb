@@ -748,5 +748,165 @@
   "new_price": 5399.0,
   "change": 511.0,
   "change_pct": 10.45
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Aventon",
+  "name": "SRAM Suspension Fork",
+  "url": "https://www.aventon.com/en-ca/products/sram-suspension-fork",
+  "previous_price": 633.98,
+  "new_price": 635.84,
+  "change": 1.86,
+  "change_pct": 0.29
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Aventon",
+  "name": "Aventon Mid-Drive Motor",
+  "url": "https://www.aventon.com/en-ca/products/aventon-mid-drive-motor",
+  "previous_price": 1086.42,
+  "new_price": 1089.61,
+  "change": 3.19,
+  "change_pct": 0.29
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Rad Power Bikes",
+  "name": "RadRunner\u2122 Max Electric Cargo Utility Bike",
+  "url": "https://radpowerbikes.ca/products/radrunner-max-electric-cargo-utility-bike",
+  "previous_price": 2899.0,
+  "new_price": 2999.0,
+  "change": 100.0,
+  "change_pct": 3.45
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Swift X 2",
+  "url": "https://www.biktrix.ca/products/swift-x-2",
+  "previous_price": 2499.0,
+  "new_price": 2196.0,
+  "change": -303.0,
+  "change_pct": -12.12
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Kutty X 3",
+  "url": "https://www.biktrix.ca/products/kutty-x3",
+  "previous_price": 2177.0,
+  "new_price": 1877.0,
+  "change": -300.0,
+  "change_pct": -13.78
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Stunner Step-Over Auto",
+  "url": "https://www.biktrix.ca/products/stunner-step-over-auto",
+  "previous_price": 2999.0,
+  "new_price": 2196.0,
+  "change": -803.0,
+  "change_pct": -26.78
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Stunner GO",
+  "url": "https://www.biktrix.ca/products/stunner-go",
+  "previous_price": 1999.0,
+  "new_price": 1292.0,
+  "change": -707.0,
+  "change_pct": -35.37
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra FS Pro 3",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-fs-pro-3-fat",
+  "previous_price": 3790.0,
+  "new_price": 3490.0,
+  "change": -300.0,
+  "change_pct": -7.92
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "BTX Moto Volt 72",
+  "url": "https://www.biktrix.ca/products/btx-moto-volt-72",
+  "previous_price": 6499.0,
+  "new_price": 4682.0,
+  "change": -1817.0,
+  "change_pct": -27.96
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Monte Capro Ultra",
+  "url": "https://www.biktrix.ca/products/monte-capro-ultra",
+  "previous_price": 6999.0,
+  "new_price": 5766.0,
+  "change": -1233.0,
+  "change_pct": -17.62
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Stunner LT 8",
+  "url": "https://www.biktrix.ca/products/stunner-lt-8",
+  "previous_price": 2599.0,
+  "new_price": 1987.0,
+  "change": -612.0,
+  "change_pct": -23.55
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Duo 4 Step-Over | 52V",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-duo-4-step-over",
+  "previous_price": 3799.0,
+  "new_price": 3196.0,
+  "change": -603.0,
+  "change_pct": -15.87
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra FS Pro 3 MTB",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-fs-pro-3-mtb",
+  "previous_price": 3790.0,
+  "new_price": 3490.0,
+  "change": -300.0,
+  "change_pct": -7.92
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Monte Capro Ultra 2 Boost",
+  "url": "https://www.biktrix.ca/products/monte-capro-ultra-2-boost",
+  "previous_price": 6699.0,
+  "new_price": 5766.0,
+  "change": -933.0,
+  "change_pct": -13.93
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Juggernaut Ultra Duo 4 Step-Thru | 52V",
+  "url": "https://www.biktrix.ca/products/juggernaut-ultra-duo-4-step-thru",
+  "previous_price": 3799.0,
+  "new_price": 3196.0,
+  "change": -603.0,
+  "change_pct": -15.87
+ },
+ {
+  "date": "2027-01-01T13:51:06+00:00",
+  "site": "Biktrix",
+  "name": "Monte Capro Lite",
+  "url": "https://www.biktrix.ca/products/monte-capro-lite",
+  "previous_price": 5399.0,
+  "new_price": 4888.0,
+  "change": -511.0,
+  "change_pct": -9.46
  }
 ]
